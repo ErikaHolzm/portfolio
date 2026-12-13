@@ -39,14 +39,19 @@ function Proyectos() {
       ],
     },
     {
-      nombre: "Tienda de mascotas",
+      nombre: "Alquiler de autos",
       descripcion:
-        "E-commerce responsive para venta de productos para mascotas usando Vue.js, Node.js, Express y MySQL. El backend está funcional, pero para la demostración en el portfolio se muestran imágenes del proyecto ya que el deploy no permite interactuar con la base de datos en vivo.",
-      enlace: "https://nuevoproyecto-x5ju.vercel.app/#/home",
+        "Aplicación web responsive de alquiler de autos, con frontend en React y API REST en Python (Flask) con MySQL. Permite buscar autos por ciudad y fechas libres, reservar (con validación de fechas pasadas o ya ocupadas) y consultar el historial; desde el panel de administración se gestionan la flota y todas las reservas. Login con JWT y permisos por rol (cliente y administrador). Está publicada y funciona en vivo: el frontend y la API en Vercel, y la base de datos en TiDB Cloud (compatible con MySQL). Para probarla podés crear una cuenta o entrar con cliente.demo@example.com / ClienteDemo-2026, o con admin.demo@example.com / AdminDemo-2026 para ver el panel de administración.",
+      enlace:
+        "https://front-end-autos-abc123.vercel.app",
       imagenes: [
-        "/proyectos/MASCOTAS/mascotas.png",
-        "/proyectos/MASCOTAS/mascotas1.png",
-        "/proyectos/MASCOTAS/mascotas3.png",
+        "/proyectos/AUTOS/autos.png",
+        "/proyectos/AUTOS/autos2.png",
+        "/proyectos/AUTOS/autos3.png",
+        "/proyectos/AUTOS/autos4.png",
+        "/proyectos/AUTOS/autos5.png",
+        "/proyectos/AUTOS/autos6.png",
+        "/proyectos/AUTOS/autos7.png",
       ],
     },
     {
@@ -64,6 +69,17 @@ function Proyectos() {
       ],
     },
     {
+      nombre: "Tienda de mascotas",
+      descripcion:
+        "E-commerce responsive para venta de productos para mascotas usando Vue.js, Node.js, Express y MySQL. El backend está funcional, pero para la demostración en el portfolio se muestran imágenes del proyecto ya que el deploy no permite interactuar con la base de datos en vivo.",
+      enlace: "https://nuevoproyecto-x5ju.vercel.app/#/home",
+      imagenes: [
+        "/proyectos/MASCOTAS/mascotas.png",
+        "/proyectos/MASCOTAS/mascotas1.png",
+        "/proyectos/MASCOTAS/mascotas3.png",
+      ],
+    },
+    {
       nombre: "Portfolio personal",
       descripcion:
         "Portfolio personal responsive hecho con React para mostrar mis proyectos y habilidades. No tiene imágenes porque ya es el propio portfolio.",
@@ -78,22 +94,6 @@ function Proyectos() {
         "/proyectos/PELUQUERIA/peluqueria.png",
         "/proyectos/PELUQUERIA/peluqueria2.png",
         "/proyectos/PELUQUERIA/peluqueria3.png",
-      ],
-    },
-    {
-      nombre: "Alquiler de autos",
-      descripcion:
-        "Aplicación web responsive de alquiler de autos hecho con React, Python (Flask) y MySQL. El backend está funcional, pero para la demostración en el portfolio se muestran imágenes del proyecto ya que el deploy no muestra la funcionalidad en vivo.",
-      enlace:
-        "https://front-end-autos-abc123.vercel.app",
-      imagenes: [
-        "/proyectos/AUTOS/autos.png",
-        "/proyectos/AUTOS/autos2.png",
-        "/proyectos/AUTOS/autos3.png",
-        "/proyectos/AUTOS/autos4.png",
-        "/proyectos/AUTOS/autos5.png",
-        "/proyectos/AUTOS/autos6.png",
-        "/proyectos/AUTOS/autos7.png",
       ],
     },
     {
