@@ -19,7 +19,10 @@ html {
 
 body {
   max-width: 100%;
-  overflow-x: hidden; /* nada puede generar scroll horizontal */
+  /* Nada puede generar scroll horizontal. "clip" recorta sin crear un scroll aparte
+     ("hidden" queda solo para navegadores viejos que no conocen "clip"). */
+  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 .container {
@@ -34,7 +37,10 @@ body {
   padding: 20px;
   justify-content: center;
   margin: 0;
-  overflow-x: hidden;       /* antes lo pisaba "overflow: visible" y no hacía nada */
+  /* Con "hidden" esta caja tenía su propio scroll vertical (el navegador pasa el eje Y a "auto")
+     y competía con el de la página. "clip" recorta lo que se sale por los costados sin eso. */
+  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 /* Con align-items:center los hijos toman el ancho de su contenido
