@@ -1,6 +1,7 @@
 import React from 'react';
 import SobreMi from './components/SobreMi';
 import Proyectos from './components/Proyectos';
+import Testing from './components/Testing';
 import Habilidades from './components/Habilidades';
  import Footer from './components/Footer';
 import LluviaEstrellas from './components/LluviaEstrellas';
@@ -44,7 +45,10 @@ function App() {
         </div>
         <div data-aos="fade-up" data-aos-delay="100">
           <Proyectos />
-          
+        </div>
+
+        <div data-aos="fade-up" data-aos-delay="50">
+          <Testing />
         </div>
 
         <div data-aos="fade-up" data-aos-delay="50">

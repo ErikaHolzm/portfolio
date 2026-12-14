@@ -1,0 +1,128 @@
+/* =====================================
+   TESTING Y QA (mismo ancho y tarjetas que Proyectos)
+===================================== */
+
+.testing {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 600px;
+  padding: clamp(8px, 3.5vw, 20px);
+  margin: 0 auto 20px;
+  color: var(--texto);
+}
+
+.testing *,
+.testing *::before,
+.testing *::after {
+  box-sizing: border-box;
+}
+
+.testing h2 {
+  margin: 0 0 10px;
+  color: var(--texto);
+  font-size: clamp(22px, 5.5vw, 28px);
+  text-decoration: underline;
+}
+
+.testing-intro {
+  margin: 0 0 18px;
+  font-size: clamp(13px, 3.6vw, 15px);
+  line-height: 1.5;
+  opacity: 0.85;
+}
+
+.testing-lista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(0.8rem, 2.5vw, 1.1rem);
+}
+
+.testing-caso {
+  background-color: var(--fondo-tarjeta);
+  border-radius: 12px;
+  padding: clamp(12px, 3vw, 18px);
+  border-left: 4px solid #ab0af0;
+}
+
+.testing-cabecera {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.testing-icono {
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: rgba(171, 10, 240, 0.15);
+  color: #ab0af0;
+  font-size: 1.1rem;
+}
+
+.testing-cabecera h3 {
+  margin: 0;
+  font-size: clamp(15px, 4.2vw, 18px);
+}
+
+.testing-dato {
+  font-size: clamp(12px, 3.4vw, 14px);
+  font-weight: bold;
+  color: #ab0af0;
+}
+
+.testing-puntos {
+  margin: 0 0 6px;
+  padding-left: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: clamp(13px, 3.6vw, 15px);
+  line-height: 1.45;
+}
+
+.testing-caso p {
+  margin: 0 0 6px;
+  font-size: clamp(13px, 3.6vw, 15px);
+  line-height: 1.45;
+}
+
+.testing-caso a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  color: #ab0af0;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: clamp(13px, 3.6vw, 15px);
+}
+
+.testing-caso a svg {
+  font-size: 0.75em;
+}
+
+.testing-caso a:hover {
+  color: #7a05a8;
+  text-decoration: underline;
+}
+
+.testing-equipo {
+  border-left-color: #00a881;
+}
+
+.testing-equipo .testing-icono {
+  background: rgba(0, 168, 129, 0.15);
+  color: #00a881;
+}
+
+.testing-equipo .testing-dato,
+.testing-equipo a {
+  color: #00a881;
+}

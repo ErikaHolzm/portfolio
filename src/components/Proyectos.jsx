@@ -25,6 +25,7 @@ function Proyectos() {
   const proyectos = [
     {
       nombre: "Vencimientos",
+      testing: "178 tests automatizados y 60 casos de prueba",
       descripcion:
         "App móvil para no olvidarte de lo que vence (libreta de conducir, seguro, cédula, carné de salud). Registro con confirmación del email por código, recuperación de contraseña por email, recordatorios con categoría y fecha, estados por colores y notificaciones locales programadas antes de cada vencimiento. Hecha con TypeScript de punta a punta: React Native + Expo, API REST con Node.js y Express, y MongoDB Atlas. Tiene 178 tests automáticos que corren con GitHub Actions en cada push, 60 casos de prueba documentados (cuenta, seguridad, fechas, notificaciones y web) y pruebas en un iPhone real; los errores encontrados se corrigieron y quedaron anotados en el README. Tiene una demo web en línea donde se puede crear una cuenta y probarla (las notificaciones solo funcionan en el teléfono).",
       enlace: "https://vencimientos-demo.vercel.app",
@@ -40,6 +41,7 @@ function Proyectos() {
     },
     {
       nombre: "Alquiler de autos",
+      testing: "15 hallazgos documentados y corregidos",
       descripcion:
         "Aplicación web responsive de alquiler de autos, con frontend en React y API REST en Python (Flask) con MySQL. Permite buscar autos por ciudad y fechas libres, reservar (con validación de fechas pasadas o ya ocupadas) y consultar el historial; desde el panel de administración se gestionan la flota y todas las reservas. Login con JWT y permisos por rol (cliente y administrador). Está publicada y funciona en vivo: el frontend y la API en Vercel, y la base de datos en TiDB Cloud (compatible con MySQL). Para probarla podés crear una cuenta o entrar con cliente.demo@example.com / ClienteDemo-2026, o con admin.demo@example.com / AdminDemo-2026 para ver el panel de administración.",
       enlace:
@@ -70,6 +72,7 @@ function Proyectos() {
     },
     {
       nombre: "Sistema de reservas Peluquería",
+      testing: "17 hallazgos, 2 de seguridad",
       descripcion:
         "Sitio de una peluquería con reserva de turnos en línea, hecho con React y una API REST en Node.js, Express y MySQL. Al reservar, el formulario muestra solo los turnos libres del día elegido (de 9 a 18, sin domingos ni horarios pasados) y el servidor controla las mismas reglas. Los clientes reservan sin cuenta; el personal entra a un panel donde ve las reservas (las nuevas aparecen marcadas) y el administrador suma gente al equipo con su rol. Login con JWT. Al probarlo encontré y corregí dos fallas de seguridad: cualquiera podía ver las reservas con los datos de los clientes, y un usuario común podía darse rol de administrador. También le hice un rediseño completo (slider, servicios con precios, menú para celular). Está en línea en Vercel con la base en TiDB Cloud; para ver el panel, entrá por «Acceso del personal» al pie de la página.",
       enlace: "https://peluqueria-theta.vercel.app",
@@ -84,6 +87,7 @@ function Proyectos() {
     },
     {
       nombre: "Sistema de ventas",
+      testing: "10 hallazgos documentados y corregidos",
       descripcion:
         "Sistema de ventas para un local de comida rápida, con una pantalla para cada rol: el cajero arma la orden y la cobra (efectivo, débito, crédito o transferencia), la cocina ve los pedidos y cambia su estado, y el admin gestiona productos y usuarios y mira el reporte del día. Frontend en Vue 3 y API REST en Node.js con Express y MySQL, login con JWT, contraseñas con bcrypt y rutas protegidas por rol. Probándolo en el celular encontré que la pantalla de ventas no se podía desplazar y nunca se llegaba a la orden; lo corregí y renové el punto de venta. Está en línea (Vercel y TiDB Cloud) y en el login hay botones para entrar como admin, cajero o cocina.",
       enlace: "https://ventas-frontend-nu.vercel.app",
@@ -96,21 +100,6 @@ function Proyectos() {
         "/proyectos/VENTAS/ventas8.png",
         "/proyectos/VENTAS/ventas3.png",
         "/proyectos/VENTAS/ventas1.png",
-      ],
-    },
-    {
-      nombre: "Veterinaria Guau Guau",
-      descripcion:
-            "Proyecto de testing manual realizado en equipo para un sistema de gestión veterinaria. Incluyó el diseño y ejecución de casos de prueba, reporte y seguimiento de incidencias, pruebas de regresión y testing exploratorio. Se trabajó de forma colaborativa utilizando Trello para la planificación y control del proceso, y se generó documentación formal con resultados y conclusiones del proyecto.",
-      enlace: "https://trello.com/b/xV40CCXv/etapa-3",
-      imagenes: [
-        "/proyectos/VETERINARIAGUAU/sandiferikson.png",
-        "/proyectos/VETERINARIAGUAU/sandiferikson1.png",
-        "/proyectos/VETERINARIAGUAU/sandiferikson2.png",
-        "/proyectos/VETERINARIAGUAU/trello.png",
-        "/proyectos/VETERINARIAGUAU/trello1.png",
-        "/proyectos/VETERINARIAGUAU/trello2.png",
-        
       ],
     },
   ];
@@ -140,6 +129,11 @@ function Proyectos() {
             )}
 
             <h3>{proyecto.nombre}</h3>
+            {proyecto.testing && (
+              <a href="#testing" className="proyecto-testing">
+                🔎 Testing: {proyecto.testing}
+              </a>
+            )}
             <p>{proyecto.descripcion}</p>
 
             <a href={proyecto.enlace} target="_blank" rel="noopener noreferrer">
