@@ -131,7 +131,7 @@ function Proyectos() {
             <h3>{proyecto.nombre}</h3>
             {proyecto.testing && (
               <a href="#testing" className="proyecto-testing">
-                🔎 Testing: {proyecto.testing}
+                Testing: {proyecto.testing}
               </a>
             )}
             <p>{proyecto.descripcion}</p>
