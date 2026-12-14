@@ -75,6 +75,7 @@ const LluviaEstrellas = ( ) => {
                         </div>
                             <button onClick={() => scrollToId('sobre-mi')}>Sobre mí</button>
                             <button onClick={() => scrollToId('proyectos')}>Proyectos</button>
+                            <button onClick={() => scrollToId('testing')}>Testing</button>
                             <button onClick={() => scrollToId('habilidades')}>Habilidades</button>
                             <button onClick={() => scrollToId('testimonios')}>Testimonios</button>
                          </div>
@@ -85,6 +86,7 @@ const LluviaEstrellas = ( ) => {
                 <div className="contenedor-botones">
                      <button onClick={() => scrollToId('sobre-mi')}>Sobre mí</button>
                      <button onClick={() => scrollToId('proyectos')}>Proyectos</button>
+                            <button onClick={() => scrollToId('testing')}>Testing</button>
                      <button onClick={() => scrollToId('habilidades')}>Habilidades</button>
                      <button onClick={() => scrollToId('testimonios')}>Testimonios</button>
                 </div>

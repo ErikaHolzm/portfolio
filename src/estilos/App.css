@@ -91,3 +91,7 @@ body,
     padding: 12px;
   }
 }
+/* Al ir a una sección desde el menú, que el título no quede tapado por el menú fijo de arriba */
+section[id] {
+  scroll-margin-top: 70px;
+}
