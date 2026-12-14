@@ -88,7 +88,7 @@ function Proyectos() {
     {
       nombre: "Sistema de reservas Peluquería",
       descripcion:
-        "Aplicación web responsive para gestionar reservas en una peluquería, hecha con React, Node.js, Express y MySQL. Backend totalmente funcional; en el portfolio se muestran imágenes para la demostración porque el deploy público no permite la interacción completa.",
+        "Sitio responsive de una peluquería con reserva de turnos en línea, hecho con React y una API REST en Node.js con Express y MySQL. El formulario muestra solo los turnos libres de cada día (de 9 a 18, sin domingos ni fechas pasadas) y el servidor valida las mismas reglas. Panel de administración para ver y cancelar reservas y gestionar usuarios, con login JWT y roles. Al probarlo encontré y corregí fallas de seguridad: las reservas con datos de los clientes eran públicas y un usuario común podía darse rol de administrador. Está publicada en Vercel con la base en TiDB Cloud; en el login hay botones para entrar como administrador o cliente.",
       enlace: "https://peluqueria-theta.vercel.app",
       imagenes: [
         "/proyectos/PELUQUERIA/peluqueria.png",
@@ -99,7 +99,7 @@ function Proyectos() {
     {
       nombre: "Sistema de ventas",
       descripcion:
-        "Sistema de ventas para restaurante, desarrollado con Vue en el frontend. Incluye gestión de productos, categorías, carrito y pedidos. El backend está desarrollado con Node.js, Express, utilizando MySQL. En el portfolio se muestran imágenes del proyecto debido a limitaciones del deploy en la demo en vivo",
+        "Sistema de ventas para un local de comida rápida, con un panel para cada rol: el cajero arma y cobra los pedidos, la cocina los prepara y cambia su estado, y el admin gestiona productos y usuarios y ve el reporte del día por estado y método de pago. Frontend en Vue 3 y API REST en Node.js con Express y MySQL, login con JWT, contraseñas con bcrypt y rutas protegidas por rol. Está publicada y funciona en vivo (Vercel y TiDB Cloud): en el login hay botones para entrar como admin, cajero o cocina.",
       enlace: "https://ventas-frontend-nu.vercel.app/login",
       imagenes: [
         "/proyectos/VENTAS/ventas1.png",
