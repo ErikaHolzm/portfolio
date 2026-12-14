@@ -7,7 +7,13 @@ function SobreMi() {
         <h2>Sobre mí</h2>
          
       <p>
-      ¡Hola! Soy Erika Holzmann, Tester y Desarrolladora Full Stack, con enfoque en la calidad del software y la experiencia del usuario. Realizo pruebas funcionales, testing exploratorio y diseño de casos de prueba, detectando y documentando errores para asegurar aplicaciones estables y confiables. Cuento con conocimientos en desarrollo web utilizando tecnologías como Node.js, Express, React, Vue.js, MySQL, Mongo, Docker, Python, Flask, CSS, Javascript, lo que me permite comprender en profundidad los sistemas que pruebo y colaborar de forma efectiva con equipos de desarrollo. Me caracterizo por el compromiso, la atención al detalle y la adaptabilidad a distintos entornos y desafíos.
+        ¡Hola! Soy Erika Holzmann, desarrolladora Full Stack y tester de Maldonado, Uruguay. Hago aplicaciones web y móviles de punta a punta (frontend, API y base de datos) y las pruebo como lo haría alguien que las usa por primera vez: con casos de prueba, testing exploratorio y tests automatizados.
+      </p>
+      <p>
+        Todos mis proyectos están publicados y se pueden probar, y en cada uno documento lo que encuentro al probarlo y cómo lo corrijo.
+      </p>
+      <p>
+        Trabajo con JavaScript y TypeScript (React, React Native, Vue, Node.js y Express), Python con Flask, MySQL y MongoDB, Git y Vercel. Me caracterizo por el compromiso y la atención al detalle, y me gusta entender cómo funciona todo por dentro.
       </p>
 
 
