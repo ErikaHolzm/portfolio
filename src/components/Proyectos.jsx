@@ -57,7 +57,7 @@ function Proyectos() {
     {
       nombre: "Les Délices",
       descripcion:
-            "Sitio web informativo responsive para una confitería, desarrollado con Vue.js y Tailwind CSS. Permite visualizar productos, conocer la ubicación del local mediante Google Maps y facilitar el contacto directo a través de WhatsApp. Enfocado en una interfaz moderna, clara y adaptable a dispositivos móviles.",
+            "Sitio web responsive para un restaurante y café de Punta del Este, hecho como proyecto freelance con Vue.js y Tailwind CSS. Muestra la carta con fotos, la historia del local, los horarios, la ubicación en Google Maps y un botón para escribir por WhatsApp. Está pensado primero para el celular, con menú desplegable y secciones a las que se llega desde el menú.",
       enlace: "https://les-delices-front.vercel.app",
       imagenes: [
         "/proyectos/LESDELICES/banner.png",
@@ -69,38 +69,33 @@ function Proyectos() {
       ],
     },
     {
-      nombre: "Portfolio personal",
-      descripcion:
-        "Portfolio personal responsive hecho con React para mostrar mis proyectos y habilidades. No tiene imágenes porque ya es el propio portfolio.",
-      enlace: "#",
-    },
-    {
       nombre: "Sistema de reservas Peluquería",
       descripcion:
-        "Sitio responsive de una peluquería con reserva de turnos en línea, hecho con React y una API REST en Node.js con Express y MySQL. El formulario muestra solo los turnos libres de cada día (de 9 a 18, sin domingos ni fechas pasadas) y el servidor valida las mismas reglas. Panel de administración para ver y cancelar reservas y gestionar usuarios, con login JWT y roles. Al probarlo encontré y corregí fallas de seguridad: las reservas con datos de los clientes eran públicas y un usuario común podía darse rol de administrador. Está publicada en Vercel con la base en TiDB Cloud; en el login hay botones para entrar como administrador o cliente.",
+        "Sitio de una peluquería con reserva de turnos en línea, hecho con React y una API REST en Node.js, Express y MySQL. Al reservar, el formulario muestra solo los turnos libres del día elegido (de 9 a 18, sin domingos ni horarios pasados) y el servidor controla las mismas reglas. El administrador ve y cancela reservas y gestiona usuarios, con login JWT y roles. Al probarlo encontré y corregí dos fallas de seguridad: cualquiera podía ver las reservas con los datos de los clientes, y un usuario común podía darse rol de administrador. También le hice un rediseño completo (slider, servicios con precios, menú para celular). Está en línea en Vercel con la base en TiDB Cloud, y en el login hay botones para entrar como administrador o cliente.",
       enlace: "https://peluqueria-theta.vercel.app",
       imagenes: [
-        "/proyectos/PELUQUERIA/peluqueria.png",
+        "/proyectos/PELUQUERIA/peluqueria1.png",
         "/proyectos/PELUQUERIA/peluqueria2.png",
         "/proyectos/PELUQUERIA/peluqueria3.png",
+        "/proyectos/PELUQUERIA/peluqueria4.png",
+        "/proyectos/PELUQUERIA/peluqueria5.png",
+        "/proyectos/PELUQUERIA/peluqueria6.png",
       ],
     },
     {
       nombre: "Sistema de ventas",
       descripcion:
-        "Sistema de ventas para un local de comida rápida, con un panel para cada rol: el cajero arma y cobra los pedidos, la cocina los prepara y cambia su estado, y el admin gestiona productos y usuarios y ve el reporte del día por estado y método de pago. Frontend en Vue 3 y API REST en Node.js con Express y MySQL, login con JWT, contraseñas con bcrypt y rutas protegidas por rol. Está publicada y funciona en vivo (Vercel y TiDB Cloud): en el login hay botones para entrar como admin, cajero o cocina.",
-      enlace: "https://ventas-frontend-nu.vercel.app/login",
+        "Sistema de ventas para un local de comida rápida, con una pantalla para cada rol: el cajero arma la orden y la cobra (efectivo, débito, crédito o transferencia), la cocina ve los pedidos y cambia su estado, y el admin gestiona productos y usuarios y mira el reporte del día. Frontend en Vue 3 y API REST en Node.js con Express y MySQL, login con JWT, contraseñas con bcrypt y rutas protegidas por rol. Probándolo en el celular encontré que la pantalla de ventas no se podía desplazar y nunca se llegaba a la orden; lo corregí y renové el punto de venta. Está en línea (Vercel y TiDB Cloud) y en el login hay botones para entrar como admin, cajero o cocina.",
+      enlace: "https://ventas-frontend-nu.vercel.app",
       imagenes: [
-        "/proyectos/VENTAS/ventas1.png",
-        "/proyectos/VENTAS/ventas5.png",
-        "/proyectos/VENTAS/ventas4.png",
-        "/proyectos/VENTAS/ventas6.png",
-        "/proyectos/VENTAS/ventas.png",
         "/proyectos/VENTAS/ventas2.png",
-        "/proyectos/VENTAS/ventas10.png",
+        "/proyectos/VENTAS/ventas4.png",
+        "/proyectos/VENTAS/ventas5.png",
+        "/proyectos/VENTAS/ventas6.png",
         "/proyectos/VENTAS/ventas7.png",
-        "/proyectos/VENTAS/ventas3.png",
         "/proyectos/VENTAS/ventas8.png",
+        "/proyectos/VENTAS/ventas3.png",
+        "/proyectos/VENTAS/ventas1.png",
       ],
     },
     {
