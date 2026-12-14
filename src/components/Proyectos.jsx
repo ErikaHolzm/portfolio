@@ -69,17 +69,6 @@ function Proyectos() {
       ],
     },
     {
-      nombre: "Tienda de mascotas",
-      descripcion:
-        "E-commerce responsive para venta de productos para mascotas usando Vue.js, Node.js, Express y MySQL. El backend está funcional, pero para la demostración en el portfolio se muestran imágenes del proyecto ya que el deploy no permite interactuar con la base de datos en vivo.",
-      enlace: "https://nuevoproyecto-x5ju.vercel.app/#/home",
-      imagenes: [
-        "/proyectos/MASCOTAS/mascotas.png",
-        "/proyectos/MASCOTAS/mascotas1.png",
-        "/proyectos/MASCOTAS/mascotas3.png",
-      ],
-    },
-    {
       nombre: "Portfolio personal",
       descripcion:
         "Portfolio personal responsive hecho con React para mostrar mis proyectos y habilidades. No tiene imágenes porque ya es el propio portfolio.",
